@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TopperMinds</title>
+<meta name="description" content="TopperMinds is India's all-in-one online learning subscription: government exam preparation for SSC, UPSC, banking, railways, state PSC and defence, UGC-approved online degree courses, IIM and IIT executive programs online, and one-on-one doubt clearing with experts.">
+<meta name="keywords" content="government exam preparation online, ssc cgl online coaching, affordable upsc online coaching, bank exam online coaching, state psc online coaching, ugc approved online degree, online mba in india, iim executive programs online, iit certification courses online, online doubt clearing with experts, online learning subscription india, topper minds">
+<meta property="og:title" content="TopperMinds | One subscription for exams, degrees and executive programs">
+<meta property="og:description" content="Government exam preparation, online degrees and IIM/IIT executive programs with one-on-one doubt clearing, under one affordable subscription.">
+<link rel="icon" href="favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Lexend:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"TopperMinds","description":"Subscription-based digital learning platform for higher education, executive education and competitive exam preparation in India.","sameAs":["https://www.youtube.com/channel/UCmeOoXkxWMEIHDMv3fzqUsQ","https://www.linkedin.com/in/topper-minds-045953446"]}
+</script>
+<style>
+/* VOICE everyday learning brand, confident and warm, illustrated-poster hero
+   IDEA the logo's open book: three pages fanning up into three learning paths under one graduation cap
+   PICTURE large SVG open book whose pages become three rising paths (exams, degrees, executive) ending at the star
+   COLOUR deep logo navy field, logo blue + teal pages, marigold accent from the star; white ground below
+   TYPE Poppins 700/800 (matches the logo's rounded geometric lettering) + Lexend for reading
+   LAYOUT laptop: title top-left over navy, book picture spanning right 55%; phone: title, picture, buttons */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#08132e);--ink:light-dark(#0b1f4d,#e8eefc);--soft:light-dark(#4a5878,#a9b6d6);
+--navy:#0b2a6b;--deep:#071d4f;--blue:#1673e6;--sky:#18a9f2;--teal:#16c2b0;--gold:#f7b21b;--orange:#f2841b;
+--panel:light-dark(#f3f7ff,#0f1f45);--line:light-dark(#d9e3f5,#21345f);--tint:light-dark(#e7fbf8,#0c3137)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Lexend,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.6vw,42px)}
+h3{font-size:20px}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.lede{color:var(--soft);max-width:62ch;margin-top:12px;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font:600 16px Lexend,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.btn:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.gold{background:var(--gold);color:#13213f}
+.gold:hover{background:#ffc53d}
+.ghost{border-color:currentColor;color:#fff;background:transparent}
+.ghost:hover{background:rgba(255,255,255,.1)}
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;padding:10px max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 20px Poppins,sans-serif}
+.brand img{width:44px;height:44px;border-radius:50%;background:#fff}
+.brand b{color:#5fe0d2;font-weight:800}
+.links{display:flex;gap:4px 18px;flex-wrap:wrap;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;opacity:.88;padding:6px 0}
+.links a:hover{opacity:1;text-decoration:underline}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+/* hero */
+.hero{background:linear-gradient(160deg,var(--navy),var(--deep) 70%);color:#fff;padding-top:clamp(28px,4vw,56px);padding-bottom:0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px;align-items:end}
+.hero .copy{padding-bottom:clamp(32px,5vw,72px)}
+.hero h1{font-size:clamp(34px,4.6vw,56px);font-weight:800}
+.hero h1 span{display:block;color:#fff}
+.hero p{color:#cfdcff;margin-top:18px;font-size:17px;max-width:54ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
+.chips li{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:4px 12px;font-size:14px}
+.fig{position:relative;min-height:440px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font-family:Poppins,sans-serif;font-weight:700}
+@media(prefers-reduced-motion:no-preference){.rise{animation:rise 1.1s ease-out both}.rise:nth-of-type(2){animation-delay:.15s}.rise:nth-of-type(3){animation-delay:.3s}@keyframes rise{from{transform:translateY(40px);opacity:0}}}
+/* pillars */
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:32px}
+.pill{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.pill .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center}
+.pill ul{margin:0;padding-left:18px;color:var(--soft)}
+.pill li{margin:3px 0}
+.pill a.more{margin-top:auto;font-weight:600;color:var(--blue);text-decoration:none}
+:root[data-theme=dark] .pill a.more{color:#6fb6ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pill a.more{color:#6fb6ff}}
+/* exams */
+.exams{background:var(--tint)}
+.ex{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:30px}
+.e{background:var(--bg);border-radius:16px;padding:18px 20px;border:1px solid var(--line)}
+.e h3{font-size:18px;display:flex;align-items:center;gap:10px}
+.e h3 i{width:12px;height:12px;border-radius:50%;flex:none}
+.e p{color:var(--soft);font-size:15px;margin-top:6px}
+.e small{display:block;margin-top:10px;font-size:13px;color:var(--soft)}
+/* doubt */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.chat{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px}
+.chat header{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 16px Poppins,sans-serif;flex:none}
+.chat header small{display:block;color:var(--soft);font-size:13px}
+.msg{max-width:84%;padding:10px 14px;border-radius:16px;font-size:15px}
+.me{align-self:flex-end;background:var(--blue);color:#fff;border-bottom-right-radius:4px}
+.ex2{align-self:flex-start;background:var(--bg);border:1px solid var(--line);border-bottom-left-radius:4px}
+.eq{font-family:Poppins,sans-serif;font-weight:600;white-space:nowrap}
+.ticks{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.ticks li{padding-left:30px;position:relative}
+.ticks li::before{content:"";position:absolute;left:0;top:4px;width:18px;height:18px;border-radius:50%;background:var(--teal);box-shadow:inset 0 0 0 5px var(--bg)}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:34px;border-top:4px solid var(--gold)}
+.st{padding:20px 18px 0 0;position:relative}
+.st::before{content:"";position:absolute;top:-12px;left:0;width:20px;height:20px;border-radius:50%;background:var(--gold);border:4px solid var(--bg)}
+.st h3{font-size:18px}
+.st p{color:var(--soft);font-size:15px;margin-top:6px}
+/* pricing */
+.price{background:var(--deep);color:#fff}
+.price .lede{color:#b9c8ec}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:32px}
+.plan{background:#0f2c6e;border:1px solid #23428a;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.plan.hot{background:#fff;color:#0b1f4d;border-color:var(--gold);box-shadow:0 0 0 3px var(--gold)}
+.plan .amt{font:800 clamp(32px,3vw,40px) Poppins,sans-serif}
+.plan .amt small{font:500 15px Lexend,sans-serif;opacity:.75;white-space:nowrap}
+.plan ul{margin:0;padding-left:18px;flex:1}
+.plan li{margin:4px 0}
+.plan .tag{align-self:flex-start;background:var(--gold);color:#13213f;font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px}
+.note{font-size:13px;opacity:.75;margin-top:18px}
+/* compare */
+.scroll{overflow-x:auto;margin-top:28px;border:1px solid var(--line);border-radius:16px}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--panel);font-family:Poppins,sans-serif;font-size:14px}
+th.us,td.us{background:color-mix(in srgb,var(--teal) 14%,var(--bg));font-weight:600}
+td.y{color:#0f9e8f;font-weight:600}td.n{color:var(--soft)}
+tr:last-child td{border-bottom:0}
+/* lead form */
+.lead{background:linear-gradient(120deg,var(--blue),var(--teal));color:#fff}
+.lead .split{align-items:start}
+.lead p.lede{color:#eaf6ff}
+form{background:var(--bg);color:var(--ink);border-radius:20px;padding:24px;display:grid;gap:14px}
+label{font-size:14px;font-weight:600;display:grid;gap:6px}
+input,select{font:16px Lexend,sans-serif;min-height:48px;border-radius:12px;border:1.5px solid var(--line);padding:0 14px;background:var(--panel);color:var(--ink);width:100%}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.ok{display:none;background:var(--tint);border-radius:12px;padding:12px 14px;font-size:15px}
+.ok.on{display:block}
+.err{color:#c0352b;font-size:14px;min-height:1em}
+/* faq */
+.faq{max-width:860px;margin-top:26px}
+details{border-bottom:1px solid var(--line);padding:6px 0}
+summary{cursor:pointer;font:600 17px Poppins,sans-serif;padding:12px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--blue)}
+details[open] summary::after{content:"–"}
+details p{color:var(--soft);padding:0 0 14px}
+footer{background:#050f2b;color:#c8d4f2;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+footer h3{font-size:16px;color:#fff;margin-bottom:10px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.legal{border-top:1px solid #1b2a55;margin-top:32px;padding-top:18px;font-size:13px;color:#8fa0c8}
+@media(max-width:900px){.hero .wrap,.split{grid-template-columns:minmax(0,1fr)}.fig{min-height:340px}.hero .copy{padding-bottom:0}.grid3,.plans{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}footer .wrap{grid-template-columns:1fr 1fr}.links{display:none}}
+@media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr);border-top:0;border-left:4px solid var(--gold);padding-left:20px}.st::before{top:22px;left:-32px}.fig{min-height:290px}nav .btn{display:none}footer .wrap{grid-template-columns:1fr}.hero .copy .cta{order:3}}
+</style>
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="logo.png" alt="TopperMinds logo">Topper<b>Minds</b></a>
+    <div class="links">
+      <a href="#programs">Programs</a><a href="#exams">Govt exams</a><a href="#doubts">Doubt clearing</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+    </div>
+    <a class="btn gold" href="#mock-test">Free mock test</a>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div class="copy">
+      <h1><span>One subscription.</span> Every step from exam prep to IIM programs.</h1>
+      <p>TopperMinds brings government exam preparation, UGC-approved online degrees and IIM &amp; IIT executive programs into one affordable online learning subscription, with one-on-one doubt clearing from subject experts.</p>
+      <div class="cta">
+        <a class="btn gold" href="#mock-test">Take a free mock test</a>
+        <a class="btn ghost" href="#programs">Explore programs</a>
+      </div>
+      <ul class="chips" aria-label="Popular">
+        <li>SSC CGL</li><li>UPSC</li><li>Banking</li><li>Railways</li><li>State PSC</li><li>Online MBA</li><li>IIM executive</li>
+      </ul>
+    </div>
+    <div class="fig" aria-hidden="true">
+      <svg id="book" viewBox="0 0 640 460" preserveAspectRatio="xMidYMax meet">
+        <defs>
+          <linearGradient id="pg1" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f2841b"/><stop offset="1" stop-color="#f7c52b"/></linearGradient>
+          <linearGradient id="pg2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0f4fd6"/><stop offset="1" stop-color="#18a9f2"/></linearGradient>
+          <linearGradient id="pg3" x1="1" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#14b8a6"/><stop offset="1" stop-color="#2fe0c8"/></linearGradient>
+          <radialGradient id="glow" cx=".5" cy=".4" r=".5"><stop offset="0" stop-color="#2a63d8" stop-opacity=".55"/><stop offset="1" stop-color="#2a63d8" stop-opacity="0"/></radialGradient>
+        </defs>
+        <ellipse cx="320" cy="200" rx="310" ry="190" fill="url(#glow)"/>
+        <g id="stars"></g>
+        <!-- paths rising from the book -->
+        <path class="rise" d="M250 380 C170 300 120 240 96 150" stroke="#f7a11b" stroke-width="34" fill="none" stroke-linecap="round" opacity=".95"/>
+        <path class="rise" d="M320 360 C320 280 320 200 320 120" stroke="#1e8cf0" stroke-width="40" fill="none" stroke-linecap="round"/>
+        <path class="rise" d="M390 380 C470 300 520 240 544 150" stroke="#22cdb8" stroke-width="34" fill="none" stroke-linecap="round" opacity=".95"/>
+        <!-- path end markers -->
+        <g font-size="17" fill="#fff">
+          <circle cx="96" cy="140" r="30" fill="#fff"/><path d="M84 146 l8 -18 8 18 z M80 150 h32" stroke="#f2841b" stroke-width="4" fill="#f7c52b" stroke-linejoin="round"/>
+          <text x="96" y="94" text-anchor="middle">Govt exams</text>
+          <circle cx="544" cy="140" r="30" fill="#fff"/><rect x="530" y="126" width="28" height="22" rx="3" fill="none" stroke="#14b8a6" stroke-width="4"/><path d="M536 134 h16 M536 141 h10" stroke="#14b8a6" stroke-width="3"/>
+          <text x="544" y="94" text-anchor="middle">Degrees</text>
+        </g>
+        <!-- graduation cap and star over centre path -->
+        <g>
+          <circle cx="320" cy="104" r="34" fill="#18a9f2"/>
+          <path d="M232 52 L320 16 L408 52 L320 86 Z" fill="#0a2a70" stroke="#3e6fd8" stroke-width="2"/>
+          <path d="M278 68 v22 q42 24 84 0 v-22 l-42 18 z" fill="#0a2a70"/>
+          <path d="M396 56 v40" stroke="#0a2a70" stroke-width="4"/><circle cx="396" cy="100" r="7" fill="#0a2a70"/>
+          <path d="M452 14 l7 18 18 7 -18 7 -7 18 -7 -18 -18 -7 18 -7 z" fill="#f7b21b"/>
+          <text x="320" y="152" text-anchor="middle" font-size="16" fill="#fff" style="paint-order:stroke;stroke:#0b3fa6;stroke-width:5px">IIM &amp; IIT executive</text>
+        </g>
+        <!-- open book -->
+        <g>
+          <path d="M60 330 Q190 300 320 380 L320 460 Q190 400 60 420 Z" fill="#0a2a70"/>
+          <path d="M580 330 Q450 300 320 380 L320 460 Q450 400 580 420 Z" fill="#082159"/>
+          <path d="M78 312 Q200 286 320 360 L320 440 Q200 380 78 398 Z" fill="url(#pg1)"/>
+          <path d="M562 312 Q440 286 320 360 L320 440 Q440 380 562 398 Z" fill="url(#pg3)"/>
+          <path d="M78 312 Q200 286 320 360" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none"/>
+          <path d="M562 312 Q440 286 320 360" stroke="#fff" stroke-opacity=".6" stroke-width="3" fill="none"/>
+          <g stroke="#fff" stroke-opacity=".35" stroke-width="3" fill="none">
+            <path d="M110 336 Q200 322 290 368"/><path d="M110 356 Q200 342 290 388"/><path d="M110 376 Q200 362 290 408"/>
+            <path d="M530 336 Q440 322 350 368"/><path d="M530 356 Q440 342 350 388"/><path d="M530 376 Q440 362 350 408"/>
+          </g>
+          <path d="M320 360 L320 460" stroke="#0a2a70" stroke-width="6"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="programs">
+  <div class="wrap">
+    <h2>Three learning paths, one TopperMinds account</h2>
+    <p class="lede">Most platforms do one thing well: test prep, or degrees, or upskilling. TopperMinds is an integrated learning ecosystem for academic excellence, professional growth and competitive exam success.</p>
+    <div class="grid3">
+      <article class="pill">
+        <div class="ic" style="background:#fff3dc"><svg width="28" height="28" viewBox="0 0 28 28"><path d="M4 22 L14 4 24 22Z" fill="#f7b21b"/><path d="M2 24h24" stroke="#f2841b" stroke-width="3"/></svg></div>
+        <h3>Government exam preparation</h3>
+        <p>Live classes, notes and mock tests for central and state government exams, built for aspirants who need quality coaching at an affordable price.</p>
+        <ul><li>SSC CGL, CHSL and MTS online coaching</li><li>Affordable UPSC online coaching</li><li>Bank, railway, defence and teaching exams</li></ul>
+        <a class="more" href="#exams">See all exams</a>
+      </article>
+      <article class="pill">
+        <div class="ic" style="background:#dff4ff"><svg width="28" height="28" viewBox="0 0 28 28"><path d="M2 10 L14 4 26 10 14 16Z" fill="#1673e6"/><path d="M7 13v6q7 5 14 0v-6" fill="none" stroke="#1673e6" stroke-width="2.5"/></svg></div>
+        <h3>Online degree courses</h3>
+        <p>Bachelor's and master's degree programs from UGC-approved partner universities, studied online while you work or prepare.</p>
+        <ul><li>Online MBA in India</li><li>Online BBA and BCom</li><li>Online MCA for working professionals</li></ul>
+        <a class="more" href="#mock-test">Get a free counselling call</a>
+      </article>
+      <article class="pill">
+        <div class="ic" style="background:#dcfaf5"><svg width="28" height="28" viewBox="0 0 28 28"><rect x="4" y="6" width="20" height="16" rx="2" fill="none" stroke="#14b8a6" stroke-width="2.5"/><path d="M8 12h12M8 17h7" stroke="#14b8a6" stroke-width="2.5"/></svg></div>
+        <h3>Executive education</h3>
+        <p>IIM executive programs online and IIT certification courses, offered in collaboration with premier institutions for working professionals.</p>
+        <ul><li>IIM certificate courses without CAT</li><li>Executive program in digital marketing</li><li>Data, AI and leadership certifications</li></ul>
+        <a class="more" href="#mock-test">Talk to a program advisor</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band exams" id="exams">
+  <div class="wrap">
+    <h2>Online coaching for every major government exam</h2>
+    <p class="lede">Prepare for one exam or several with the same pass. Every track includes live and recorded classes, a full mock test series, previous year papers and doubt sessions.</p>
+    <div class="ex" id="exlist"></div>
+  </div>
+</section>
+
+<section class="band" id="doubts">
+  <div class="wrap split">
+    <div>
+      <h2>Stuck on a question? Get one-on-one doubt clearing with experts</h2>
+      <p class="lede">Book a short online doubt session with a subject expert whenever you need it. No waiting for the next class and no posting in a crowded group.</p>
+      <ul class="ticks">
+        <li>Affordable one-on-one sessions with verified subject experts</li>
+        <li>Quant, reasoning, English, GS, current affairs and degree subjects</li>
+        <li>Session notes saved to your study plan</li>
+        <li>Mentor check-ins and progress tracking every week</li>
+      </ul>
+    </div>
+    <div class="chat" aria-label="Example doubt session">
+      <header><div class="av" style="background:var(--teal)">AK</div><div><b>Quant expert</b><small>Example session, SSC CGL Tier 1</small></div></header>
+      <div class="msg me">How do I solve this fast? A train 240 m long passes a pole in 12 s. Find its speed in km/h.</div>
+      <div class="msg ex2">Speed = distance ÷ time = <span class="eq">240 ÷ 12 = 20 m/s</span>. To convert, multiply by 18/5: <span class="eq">20 × 18/5 = 72 km/h</span>.</div>
+      <div class="msg ex2">Shortcut: remember <span class="eq">1 m/s = 3.6 km/h</span>. I've added 10 similar questions to your practice set.</div>
+      <div class="msg me">Got it, thanks!</div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>How TopperMinds works</h2>
+    <div class="steps">
+      <div class="st"><h3>Subscribe once</h3><p>Pick a pass and unlock all eligible content in your track.</p></div>
+      <div class="st"><h3>Learn live or recorded</h3><p>Expert classes, notes and a study plan that fits your schedule.</p></div>
+      <div class="st"><h3>Test yourself</h3><p>Mock tests with all-India rank and topic-wise analysis.</p></div>
+      <div class="st"><h3>Clear every doubt</h3><p>One-on-one sessions with subject experts when you're stuck.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band price" id="pricing">
+  <div class="wrap">
+    <h2>Simple plans. Unlimited learning.</h2>
+    <p class="lede">One subscription for unlimited access to eligible content. Degree and executive programs have their own fees, and subscribers get preferred pricing.</p>
+    <div class="plans" id="plans"></div>
+    <p class="note">Plans and prices are sample figures for this capstone concept.</p>
+  </div>
+</section>
+
+<section class="band" id="why">
+  <div class="wrap">
+    <h2>Why learners choose an all-in-one learning platform</h2>
+    <p class="lede">Compared with platforms that specialise in a single category.</p>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>What you get</th><th class="us">TopperMinds</th><th>Test-prep apps</th><th>Higher-ed platforms</th><th>Free learning sites</th></tr></thead>
+        <tbody id="cmp"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="band lead" id="mock-test">
+  <div class="wrap split">
+    <div>
+      <h2>Take a free mock test today</h2>
+      <p class="lede">Find out where you stand. Get a full-length free mock test for your exam, an all-India rank and a personal study plan from a TopperMinds mentor.</p>
+      <ul class="ticks" style="color:#fff">
+        <li>Free mock tests for SSC, banking, railways and UPSC prelims</li>
+        <li>Free counselling for online degrees and IIM programs</li>
+        <li>No payment needed</li>
+      </ul>
+    </div>
+    <form id="lf" novalidate>
+      <div class="two">
+        <label for="nm">Full name<input id="nm" autocomplete="name" required></label>
+        <label for="ph">Mobile number<input id="ph" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit number" required></label>
+      </div>
+      <label for="gl">I'm interested in
+        <select id="gl">
+          <option>SSC CGL / CHSL</option><option>UPSC</option><option>Banking (IBPS, SBI)</option><option>Railways (RRB)</option><option>State PSC</option><option>Defence (NDA, CDS)</option><option>Teaching (CTET)</option><option>Online degree</option><option>IIM / IIT executive program</option>
+        </select>
+      </label>
+      <p class="err" id="er" role="alert"></p>
+      <button class="btn gold" type="submit">Get my free mock test</button>
+      <p class="ok" id="ok" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<section class="band" id="faq">
+  <div class="wrap">
+    <h2>Frequently asked questions</h2>
+    <div class="faq" id="faqs"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="#top" style="color:#fff"><img src="logo.png" alt="">Topper<b>Minds</b></a>
+      <p style="margin-top:12px;max-width:36ch">Accessible, affordable, high-quality education for academics, competitive exams and professional growth.</p>
+    </div>
+    <div><h3>Learn</h3><ul><li><a href="#exams">Government exams</a></li><li><a href="#programs">Online degrees</a></li><li><a href="#programs">Executive education</a></li><li><a href="#doubts">Doubt clearing</a></li></ul></div>
+    <div><h3>Company</h3><ul><li><a href="#pricing">Pricing</a></li><li><a href="#why">Why TopperMinds</a></li><li><a href="#faq">FAQ</a></li><li><a href="#mock-test">Free mock test</a></li></ul></div>
+    <div><h3>Follow us</h3><ul><li><a href="https://www.youtube.com/channel/UCmeOoXkxWMEIHDMv3fzqUsQ" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.linkedin.com/in/topper-minds-045953446" target="_blank" rel="noopener">LinkedIn</a></li><li>Instagram (coming soon)</li><li>Telegram community (coming soon)</li></ul></div>
+  </div>
+  <div class="wrap legal">© 2026 TopperMinds. Concept website created for an IIM Visakhapatnam capstone project. Programs, partners and prices shown are illustrative.</div>
+</footer>
+
+<script>
+{
+const exams=[
+ ['UPSC Civil Services','#1673e6','Prelims, Mains and interview guidance with GS, CSAT and optional subject support.','IAS, IPS, IFS'],
+ ['SSC','#f2841b','SSC CGL online coaching, CHSL, MTS, GD and Stenographer with a full test series.','CGL, CHSL, MTS, CPO'],
+ ['Banking','#14b8a6','Bank exam online coaching for IBPS PO, Clerk, SBI PO and RBI Assistant.','IBPS, SBI, RBI'],
+ ['Railways','#7c4dff','Railway exam preparation online for RRB NTPC, Group D and JE.','RRB NTPC, Group D, JE'],
+ ['State PSC','#e0457b','State PSC online coaching including APPSC and TSPSC Group 1 and Group 2.','APPSC, TSPSC, others'],
+ ['Defence','#2f8f4e','NDA, CDS and AFCAT online coaching with SSB interview orientation.','NDA, CDS, AFCAT'],
+ ['Teaching','#f7b21b','CTET, state TET and KVS/NVS exam preparation with pedagogy modules.','CTET, TET, KVS'],
+ ['Other central & state exams','#0b2a6b','Insurance, police, postal and other government job exams.','LIC, police, postal']
+];
+document.getElementById('exlist').innerHTML=exams.map(e=>`<article class="e"><h3><i style="background:${e[1]}"></i>${e[0]}</h3><p>${e[2]}</p><small>${e[3]}</small></article>`).join('');
+
+const plans=[
+ {n:'Exam Pass',p:'₹499',u:'/month',f:['All courses in one exam track','Unlimited mock tests and PYQs','Live and recorded classes','Telegram study group'],c:'Start with Exam Pass'},
+ {n:'Topper Pass',p:'₹999',u:'/month',hot:1,f:['Every government exam track','4 one-on-one doubt sessions a month','Personal mentor and study plan','Weekly progress reports'],c:'Get Topper Pass'},
+ {n:'Programs',p:'From ₹40,000',u:'/program',f:['UGC-approved online degrees','IIM and IIT executive programs','EMI options and counselling','Subscriber pricing on fees'],c:'Talk to an advisor'}
+];
+document.getElementById('plans').innerHTML=plans.map(p=>`<article class="plan${p.hot?' hot':''}">${p.hot?'<span class="tag">Most popular</span>':''}<h3>${p.n}</h3><div class="amt">${p.p} <small>${p.u}</small></div><ul>${p.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn ${p.hot?'gold':'ghost'}" href="#mock-test">${p.c}</a></article>`).join('');
+
+const Y='<td class="y">Yes</td>',N='<td class="n">No</td>',L='<td class="n">Limited</td>';
+const cmp=[
+ ['Government exam coaching',Y,N,L],
+ ['Online degrees from partner universities',N,Y,N],
+ ['IIM and IIT executive programs',N,Y,N],
+ ['One-on-one doubt clearing with experts',L,L,N],
+ ['One subscription across all categories',L,N,'<td class="y">Free</td>']
+];
+document.getElementById('cmp').innerHTML=cmp.map(r=>`<tr><td>${r[0]}</td><td class="us">Yes</td>${r[1]}${r[2]}${r[3]}</tr>`).join('');
+
+const faqs=[
+ ['What does one TopperMinds subscription include?','Your pass gives unlimited access to eligible content in your track: live and recorded classes, notes, mock tests and previous year papers. The Topper Pass adds every exam track, monthly one-on-one doubt sessions and a personal mentor.'],
+ ['Can I prepare for SSC CGL and bank exams together?','Yes. Quant, reasoning and English overlap heavily across SSC, banking and railway exams, so the Topper Pass lets you prepare for several government exams with one study plan.'],
+ ['Is TopperMinds good for affordable UPSC online coaching?','The UPSC track covers Prelims, Mains and interview guidance at a fraction of typical classroom fees, with one-on-one doubt clearing for GS and optional subjects.'],
+ ['Do you offer UGC-approved online degrees?','Bachelor\'s and master\'s programs, including the online MBA, are delivered with UGC-approved partner universities. Our counsellors help you compare options before you apply.'],
+ ['Can I take IIM courses without CAT?','Yes. IIM executive programs and certificate courses for working professionals generally admit on work experience and academic background rather than a CAT score.'],
+ ['How do one-on-one doubt sessions work?','Book a slot in the app, share your question or a photo of it, and a subject expert explains it live. Notes and practice questions from the session are added to your plan.'],
+ ['Is the mock test really free?','Yes. Register with your name and mobile number to take a full-length free mock test and get your all-India rank. No payment details are needed.']
+];
+document.getElementById('faqs').innerHTML=faqs.map((f,i)=>`<details${i?'':' open'}><summary>${f[0]}</summary><p>${f[1]}</p></details>`).join('');
+const ld={'@context':'https://schema.org','@type':'FAQPage',mainEntity:faqs.map(f=>({'@type':'Question',name:f[0],acceptedAnswer:{'@type':'Answer',text:f[1]}}))};
+const sc=document.createElement('script');sc.type='application/ld+json';sc.textContent=JSON.stringify(ld);document.head.appendChild(sc);
+
+let s=7;const rnd=()=>(s=s*16807%2147483647)/2147483647;
+document.getElementById('stars').innerHTML=Array.from({length:34},()=>`<circle cx="${(rnd()*640).toFixed(0)}" cy="${(rnd()*280).toFixed(0)}" r="${(1+rnd()*2).toFixed(1)}" fill="#fff" opacity="${(.25+rnd()*.5).toFixed(2)}"/>`).join('');
+
+const f=document.getElementById('lf'),er=document.getElementById('er'),ok=document.getElementById('ok');
+f.addEventListener('submit',ev=>{ev.preventDefault();
+ const n=document.getElementById('nm').value.trim(),p=document.getElementById('ph').value.replace(/\D/g,''),g=document.getElementById('gl').value;
+ if(!n){er.textContent='Please enter your name.';return}
+ if(!/^[6-9]\d{9}$/.test(p)){er.textContent='Please enter a valid 10-digit Indian mobile number.';return}
+ er.textContent='';ok.textContent='';
+ ok.append('Thanks, '+n+'. This is a demo site, so nothing was sent, but on the live site your '+g+' mock test link would arrive on WhatsApp.');
+ ok.classList.add('on');
+});
+}
+</script>
+</body>
+</html>
