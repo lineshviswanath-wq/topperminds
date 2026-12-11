@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&amp;family=Lexend:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"EducationalOrganization","name":"TopperMinds","url":"https://topperminds.co.in/","logo":"https://topperminds.co.in/logo.png","description":"Subscription-based digital learning platform for higher education, executive education and competitive exam preparation in India.","sameAs":["https://www.youtube.com/channel/UCmeOoXkxWMEIHDMv3fzqUsQ","https://www.linkedin.com/in/topper-minds-045953446"]}
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"TopperMinds","url":"https://topperminds.co.in/","logo":"https://topperminds.co.in/logo.png","description":"Subscription-based digital learning platform for higher education, executive education and competitive exam preparation in India.","sameAs":["https://www.youtube.com/channel/UCmeOoXkxWMEIHDMv3fzqUsQ","https://www.linkedin.com/company/toppermindsedu"]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -107,6 +107,8 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .e h3 i{width:12px;height:12px;border-radius:50%;flex:none}
 .e p{color:var(--soft);font-size:15px;margin-top:6px}
 .e small{display:block;margin-top:10px;font-size:13px;color:var(--soft)}
+.e .cl{display:inline-block;margin-top:10px;font-size:14px;font-weight:600;color:var(--blue);text-decoration:none}
+.e .cl:hover{text-decoration:underline}
 /* doubt */
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
 .chat{background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px}
@@ -135,6 +137,9 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .plan .amt{font:800 clamp(32px,3vw,40px) Poppins,sans-serif}
 .plan .amt small{font:500 15px Lexend,sans-serif;opacity:.75;white-space:nowrap}
 .plan ul{margin:0;padding-left:18px;flex:1}
+.plan .for{font-size:15px;opacity:.8;margin-top:-6px}
+.plan .alt{font-size:14px;opacity:.75;margin-top:-6px}
+.combo{margin-top:22px;background:#0f2c6e;border:1px dashed #3b5cad;border-radius:16px;padding:16px 20px;font-size:15px;color:#dbe5ff}
 .plan li{margin:4px 0}
 .plan .tag{align-self:flex-start;background:var(--gold);color:#13213f;font-size:13px;font-weight:600;border-radius:999px;padding:2px 10px}
 .note{font-size:13px;opacity:.75;margin-top:18px}
@@ -157,6 +162,14 @@ input,select{font:16px Lexend,sans-serif;min-height:48px;border-radius:12px;bord
 .ok{display:none;background:var(--tint);border-radius:12px;padding:12px 14px;font-size:15px}
 .ok.on{display:block}
 .err{color:#c0352b;font-size:14px;min-height:1em}
+.blogt{background:var(--panel)}
+.bt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.bp{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;display:flex;flex-direction:column;gap:8px}
+.bp:hover{border-color:var(--blue)}
+.bp small{color:var(--teal);font-weight:600;font-size:13px}
+.bp p{color:var(--soft);font-size:15px;flex:1}
+.bp span{color:var(--blue);font-weight:600;font-size:15px}
+@media(max-width:900px){.bt{grid-template-columns:minmax(0,1fr)}}
 /* faq */
 .faq{max-width:860px;margin-top:26px}
 details{border-bottom:1px solid var(--line);padding:6px 0}
@@ -169,17 +182,21 @@ footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.2fr 1fr;gap:28px
 footer h3{font-size:16px;color:#fff;margin-bottom:10px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 footer a{text-decoration:none}footer a:hover{text-decoration:underline}
+.soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;--sbg:#050f2b}
+.soc a,.soc span{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#fff}
+.soc a:hover{background:#1673e6;--sbg:#1673e6}
+.soc .soon{opacity:.45}
 .legal{display:block !important;border-top:1px solid #1b2a55;margin-top:32px;padding-top:18px;font-size:13px;color:#8fa0c8}
-@media(max-width:900px){.hero .wrap,.split{grid-template-columns:minmax(0,1fr)}.fig{min-height:340px}.hero .copy{padding-bottom:0}.grid3,.plans{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}footer .wrap{grid-template-columns:1fr 1fr}.links{display:none}}
+@media(max-width:900px){.hero .wrap,.split{grid-template-columns:minmax(0,1fr)}.fig{min-height:340px}.hero .copy{padding-bottom:0}.grid3,.plans{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}footer .wrap{grid-template-columns:1fr 1fr}.links{order:3;width:100%;margin-left:0;flex-wrap:nowrap;overflow-x:auto;gap:18px;font-size:14px}.links a{flex:none}}
 @media(max-width:600px){.two{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr);border-top:0;border-left:4px solid var(--gold);padding-left:20px}.st::before{top:22px;left:-32px}.fig{min-height:290px}nav .btn{display:none}footer .wrap{grid-template-columns:1fr}.hero .copy .cta{order:3}}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does one TopperMinds subscription include?","acceptedAnswer":{"@type":"Answer","text":"Your pass gives unlimited access to eligible content in your track: live and recorded classes, notes, mock tests and previous year papers. The Topper Pass adds every exam track, monthly one-on-one doubt sessions and a personal mentor."}},{"@type":"Question","name":"Can I prepare for SSC CGL and bank exams together?","acceptedAnswer":{"@type":"Answer","text":"Yes. Quant, reasoning and English overlap heavily across SSC, banking and railway exams, so the Topper Pass lets you prepare for several government exams with one study plan."}},{"@type":"Question","name":"Is TopperMinds good for affordable UPSC online coaching?","acceptedAnswer":{"@type":"Answer","text":"The UPSC track covers Prelims, Mains and interview guidance at a fraction of typical classroom fees, with one-on-one doubt clearing for GS and optional subjects."}},{"@type":"Question","name":"Do you offer UGC-approved online degrees?","acceptedAnswer":{"@type":"Answer","text":"Bachelor's and master's programs, including the online MBA, are delivered with UGC-approved partner universities. Our counsellors help you compare options before you apply."}},{"@type":"Question","name":"Can I take IIM courses without CAT?","acceptedAnswer":{"@type":"Answer","text":"Yes. IIM executive programs and certificate courses for working professionals generally admit on work experience and academic background rather than a CAT score."}},{"@type":"Question","name":"How do one-on-one doubt sessions work?","acceptedAnswer":{"@type":"Answer","text":"Book a slot in the app, share your question or a photo of it, and a subject expert explains it live. Notes and practice questions from the session are added to your plan."}},{"@type":"Question","name":"Is the mock test really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Register with your name and mobile number to take a full-length free mock test and get your all-India rank. No payment details are needed."}}]}</script></head>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does one TopperMinds subscription include?", "acceptedAnswer": {"@type": "Answer", "text": "You get one TopperMinds account and choose a plan for your goal: the Exam Pass for government exams, the Degree Plan for UGC-recognised online degrees, or the Executive Plan for IIM and IIT programs. Everything inside a plan is unlimited, and you can add a second plan at 20% off."}}, {"@type": "Question", "name": "Can I prepare for SSC CGL and bank exams together?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Exam Pass covers every exam track, and quant, reasoning and English overlap heavily across SSC, banking and railway exams, so you can prepare for several government exams with one study plan."}}, {"@type": "Question", "name": "Is TopperMinds good for affordable UPSC online coaching?", "acceptedAnswer": {"@type": "Answer", "text": "The UPSC track covers Prelims, Mains and interview guidance inside the ₹499 Exam Pass, a fraction of typical classroom fees, with one-on-one doubt clearing for GS and optional subjects."}}, {"@type": "Question", "name": "Where can I see the full course curriculum?", "acceptedAnswer": {"@type": "Answer", "text": "Each plan has a curriculum page: government exams module by module, online degrees semester by semester, and executive programs month by month. Use the links in the Programs section or the top menu."}}, {"@type": "Question", "name": "Do you offer UGC-approved online degrees?", "acceptedAnswer": {"@type": "Answer", "text": "Bachelor's and master's programs, including the online MBA, are delivered with UGC-entitled partner universities. You can verify any university on the UGC-DEB website before you apply."}}, {"@type": "Question", "name": "Can I take IIM courses without CAT?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. IIM executive programs and certificate courses for working professionals generally admit on work experience and academic background rather than a CAT score. Read our guide on the blog for details."}}, {"@type": "Question", "name": "How do one-on-one doubt sessions work?", "acceptedAnswer": {"@type": "Answer", "text": "Book a slot in the app, share your question or a photo of it, and a subject expert explains it live. Notes and practice questions from the session are added to your plan."}}, {"@type": "Question", "name": "Is the mock test really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Register with your name and mobile number to take a full-length free mock test and get your all-India rank. No payment details are needed."}}]}</script></head>
 <body>
 <nav aria-label="Main">
   <div class="wrap">
     <a class="brand" href="#top"><img src="logo.png" alt="TopperMinds online learning platform logo" width="44" height="44">Topper<b>Minds</b></a>
     <div class="links">
-      <a href="#programs">Programs</a><a href="#exams">Govt exams</a><a href="#doubts">Doubt clearing</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+      <a href="courses/government-exams/">Govt exams</a><a href="courses/online-degrees/">Online degrees</a><a href="courses/executive-programs/">Executive programs</a><a href="#pricing">Pricing</a><a href="blog/">Blog</a>
     </div>
     <a class="btn gold" href="#mock-test">Free mock test</a>
   </div>
@@ -258,21 +275,21 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
         <h3>Government exam preparation</h3>
         <p>Live classes, notes and mock tests for central and state government exams, built for aspirants who need quality coaching at an affordable price.</p>
         <ul><li>SSC CGL, CHSL and MTS online coaching</li><li>Affordable UPSC online coaching</li><li>Bank, railway, defence and teaching exams</li></ul>
-        <a class="more" href="#exams">See all exams</a>
+        <a class="more" href="courses/government-exams/">View exam curriculum</a>
       </article>
       <article class="pill" id="degrees">
         <div class="ic" style="background:#dff4ff"><svg width="28" height="28" viewBox="0 0 28 28"><path d="M2 10 L14 4 26 10 14 16Z" fill="#1673e6"></path><path d="M7 13v6q7 5 14 0v-6" fill="none" stroke="#1673e6" stroke-width="2.5"></path></svg></div>
         <h3>UGC-approved online degree courses</h3>
         <p>Bachelor's and master's degree programs from UGC-approved partner universities, studied online while you work or prepare.</p>
         <ul><li>Online MBA in India</li><li>Online BBA and BCom</li><li>Online MCA for working professionals</li></ul>
-        <a class="more" href="#mock-test">Get a free counselling call</a>
+        <a class="more" href="courses/online-degrees/">View degree curriculum</a>
       </article>
       <article class="pill" id="executive">
         <div class="ic" style="background:#dcfaf5"><svg width="28" height="28" viewBox="0 0 28 28"><rect x="4" y="6" width="20" height="16" rx="2" fill="none" stroke="#14b8a6" stroke-width="2.5"></rect><path d="M8 12h12M8 17h7" stroke="#14b8a6" stroke-width="2.5"></path></svg></div>
         <h3>IIM &amp; IIT executive programs online</h3>
         <p>IIM executive programs online and IIT certification courses, offered in collaboration with premier institutions for working professionals.</p>
         <ul><li>IIM certificate courses without CAT</li><li>Executive program in digital marketing</li><li>Data, AI and leadership certifications</li></ul>
-        <a class="more" href="#mock-test">Talk to a program advisor</a>
+        <a class="more" href="courses/executive-programs/">View program curriculum</a>
       </article>
     </div>
   </div>
@@ -281,8 +298,8 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 <section class="band exams" id="exams">
   <div class="wrap">
     <h2>Government exam preparation online for every major exam</h2>
-    <p class="lede">Prepare for one exam or several with the same pass. Every track includes live and recorded classes, a full mock test series, previous year papers and doubt sessions.</p>
-    <div class="ex" id="exlist"><article class="e" id="upsc"><h3><i style="background:#1673e6"></i>UPSC Civil Services</h3><p>Prelims, Mains and interview guidance with GS, CSAT and optional subject support.</p><small>IAS, IPS, IFS</small></article><article class="e" id="ssc"><h3><i style="background:#f2841b"></i>SSC</h3><p>SSC CGL online coaching, CHSL, MTS, GD and Stenographer with a full test series.</p><small>CGL, CHSL, MTS, CPO</small></article><article class="e" id="banking"><h3><i style="background:#14b8a6"></i>Banking</h3><p>Bank exam online coaching for IBPS PO, Clerk, SBI PO and RBI Assistant.</p><small>IBPS, SBI, RBI</small></article><article class="e" id="railways"><h3><i style="background:#7c4dff"></i>Railways</h3><p>Railway exam preparation online for RRB NTPC, Group D and JE.</p><small>RRB NTPC, Group D, JE</small></article><article class="e" id="state-psc"><h3><i style="background:#e0457b"></i>State PSC</h3><p>State PSC online coaching including APPSC and TSPSC Group 1 and Group 2.</p><small>APPSC, TSPSC, others</small></article><article class="e" id="defence"><h3><i style="background:#2f8f4e"></i>Defence</h3><p>NDA, CDS and AFCAT online coaching with SSB interview orientation.</p><small>NDA, CDS, AFCAT</small></article><article class="e" id="teaching"><h3><i style="background:#f7b21b"></i>Teaching</h3><p>CTET, state TET and KVS/NVS exam preparation with pedagogy modules.</p><small>CTET, TET, KVS</small></article><article class="e" id="other-exams"><h3><i style="background:#0b2a6b"></i>Other central &amp; state exams</h3><p>Insurance, police, postal and other government job exams.</p><small>LIC, police, postal</small></article></div>
+    <p class="lede">Prepare for one exam or several with the same Exam Pass. Every track includes live and recorded classes, a full mock test series, previous year papers and doubt sessions.</p>
+    <div class="ex" id="exlist"><article class="e" id="upsc"><h3><i style="background:#1673e6"></i>UPSC Civil Services</h3><p>Prelims, Mains and interview guidance with GS, CSAT and optional subject support.</p><small>IAS, IPS, IFS</small><a class="cl" href="courses/government-exams/#upsc">Syllabus and course plan</a></article><article class="e" id="ssc"><h3><i style="background:#f2841b"></i>SSC</h3><p>SSC CGL online coaching, CHSL, MTS, GD and Stenographer with a full test series.</p><small>CGL, CHSL, MTS, CPO</small><a class="cl" href="courses/government-exams/#ssc">Syllabus and course plan</a></article><article class="e" id="banking"><h3><i style="background:#14b8a6"></i>Banking</h3><p>Bank exam online coaching for IBPS PO, Clerk, SBI PO and RBI Assistant.</p><small>IBPS, SBI, RBI</small><a class="cl" href="courses/government-exams/#banking">Syllabus and course plan</a></article><article class="e" id="railways"><h3><i style="background:#7c4dff"></i>Railways</h3><p>Railway exam preparation online for RRB NTPC, Group D and JE.</p><small>RRB NTPC, Group D, JE</small><a class="cl" href="courses/government-exams/#railways">Syllabus and course plan</a></article><article class="e" id="state-psc"><h3><i style="background:#e0457b"></i>State PSC</h3><p>State PSC online coaching including APPSC and TSPSC Group 1 and Group 2.</p><small>APPSC, TSPSC, others</small><a class="cl" href="courses/government-exams/#state-psc">Syllabus and course plan</a></article><article class="e" id="defence"><h3><i style="background:#2f8f4e"></i>Defence</h3><p>NDA, CDS and AFCAT online coaching with SSB interview orientation.</p><small>NDA, CDS, AFCAT</small><a class="cl" href="courses/government-exams/#defence">Syllabus and course plan</a></article><article class="e" id="teaching"><h3><i style="background:#f7b21b"></i>Teaching</h3><p>CTET, state TET and KVS/NVS exam preparation with pedagogy modules.</p><small>CTET, TET, KVS</small><a class="cl" href="courses/government-exams/#teaching">Syllabus and course plan</a></article><article class="e" id="other-exams"><h3><i style="background:#0b2a6b"></i>Other central &amp; state exams</h3><p>Insurance, police, postal and other government job exams.</p><small>LIC, police, postal</small></article></div>
   </div>
 </section>
 
@@ -323,8 +340,9 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
 <section class="band price" id="pricing">
   <div class="wrap">
     <h2>Affordable online learning subscription plans</h2>
-    <p class="lede">One subscription for unlimited access to eligible content. Degree and executive programs have their own fees, and subscribers get preferred pricing.</p>
-    <div class="plans" id="plans"><article class="plan"><h3>Exam Pass</h3><div class="amt">₹499 <small>/month</small></div><ul><li>All courses in one exam track</li><li>Unlimited mock tests and PYQs</li><li>Live and recorded classes</li><li>Telegram study group</li></ul><a class="btn ghost" href="#mock-test">Start with Exam Pass</a></article><article class="plan hot"><span class="tag">Most popular</span><h3>Topper Pass</h3><div class="amt">₹999 <small>/month</small></div><ul><li>Every government exam track</li><li>4 one-on-one doubt sessions a month</li><li>Personal mentor and study plan</li><li>Weekly progress reports</li></ul><a class="btn gold" href="#mock-test">Get Topper Pass</a></article><article class="plan"><h3>Programs</h3><div class="amt">From ₹40,000 <small>/program</small></div><ul><li>UGC-approved online degrees</li><li>IIM and IIT executive programs</li><li>EMI options and counselling</li><li>Subscriber pricing on fees</li></ul><a class="btn ghost" href="#mock-test">Talk to an advisor</a></article></div>
+    <p class="lede">Three plans, one for each learning goal. Each plan is a single subscription with unlimited access to everything in it, so you never buy courses one by one.</p>
+    <div class="plans" id="plans"><article class="plan hot"><span class="tag">Most popular</span><h3>Exam Pass</h3><p class="for">Government &amp; competitive exams</p><div class="amt">₹499 <small>/month</small></div><p class="alt">or ₹3,999 a year</p><ul><li>Every exam track: UPSC, SSC, banking, railways, state PSC, defence, teaching</li><li>Live and recorded classes, notes and PYQs</li><li>Unlimited mock tests with all-India rank</li><li>4 one-on-one doubt sessions a month</li><li>Personal mentor and study plan</li></ul><a class="btn gold" href="#mock-test">Start free mock test</a></article><article class="plan"><h3>Degree Plan</h3><p class="for">UGC-recognised online degrees</p><div class="amt">₹3,999 <small>/month</small></div><p class="alt">EMI on university fee from ₹45,000 a year</p><ul><li>Online MBA, BBA, BCom and MCA from UGC-entitled partner universities</li><li>Admission and documentation support</li><li>Weekly live doubt sessions for every subject</li><li>Placement and interview preparation</li><li>Exam Pass included at no extra cost</li></ul><a class="btn ghost" href="courses/online-degrees/">See degree curriculum</a></article><article class="plan"><h3>Executive Plan</h3><p class="for">IIM &amp; IIT executive programs</p><div class="amt">₹5,999 <small>/month</small></div><p class="alt">EMI on program fee from ₹60,000</p><ul><li>Executive programs from premier institutes in marketing, AI, data and leadership</li><li>Program advisor and application support</li><li>One-on-one sessions with industry mentors</li><li>Career services: CV, LinkedIn and interview prep</li><li>Certificate issued by the partner institute</li></ul><a class="btn ghost" href="courses/executive-programs/">See program curriculum</a></article></div>
+    <div class="combo"><b>One account, all three goals.</b> Every learner gets one TopperMinds account. Inside a plan, everything is unlimited. Add a second plan any time at 20% off, and degree learners get the Exam Pass free.</div>
     <p class="note">Plans and prices are sample figures for this capstone concept.</p>
   </div>
 </section>
@@ -336,7 +354,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
     <div class="scroll">
       <table>
         <thead><tr><th>What you get</th><th class="us">TopperMinds</th><th>Test-prep apps</th><th>Higher-ed platforms</th><th>Free learning sites</th></tr></thead>
-        <tbody id="cmp"><tr><td>Government exam coaching</td><td class="us">Yes</td><td class="y">Yes</td><td class="n">No</td><td class="n">Limited</td></tr><tr><td>Online degrees from partner universities</td><td class="us">Yes</td><td class="n">No</td><td class="y">Yes</td><td class="n">No</td></tr><tr><td>IIM and IIT executive programs</td><td class="us">Yes</td><td class="n">No</td><td class="y">Yes</td><td class="n">No</td></tr><tr><td>One-on-one doubt clearing with experts</td><td class="us">Yes</td><td class="n">Limited</td><td class="n">Limited</td><td class="n">No</td></tr><tr><td>One subscription across all categories</td><td class="us">Yes</td><td class="n">Limited</td><td class="n">No</td><td class="y">Free</td></tr></tbody>
+        <tbody id="cmp"><tr><td>Government exam coaching</td><td class="us">Yes</td><td class="y">Yes</td><td class="n">No</td><td class="n">Limited</td></tr><tr><td>Online degrees from partner universities</td><td class="us">Yes</td><td class="n">No</td><td class="y">Yes</td><td class="n">No</td></tr><tr><td>IIM and IIT executive programs</td><td class="us">Yes</td><td class="n">No</td><td class="y">Yes</td><td class="n">No</td></tr><tr><td>One-on-one doubt clearing with experts</td><td class="us">Yes</td><td class="n">Limited</td><td class="n">Limited</td><td class="n">No</td></tr><tr><td>One account across exams, degrees and executive programs</td><td class="us">Yes</td><td class="n">Limited</td><td class="n">No</td><td class="y">Free</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -349,7 +367,7 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
       <p class="lede">Find out where you stand. Get a full-length free mock test for your exam, an all-India rank and a personal study plan from a TopperMinds mentor.</p>
       <ul class="ticks" style="color:#fff">
         <li>Free mock tests for SSC, banking, railways and UPSC prelims</li>
-        <li>Free counselling for online degrees and IIM programs</li>
+        <li>Free counselling call for online degrees and IIM programs</li>
         <li>No payment needed</li>
       </ul>
     </div>
@@ -360,20 +378,29 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
       </div>
       <label for="gl">I'm interested in
         <select id="gl">
-          <option>SSC CGL / CHSL</option><option>UPSC</option><option>Banking (IBPS, SBI)</option><option>Railways (RRB)</option><option>State PSC</option><option>Defence (NDA, CDS)</option><option>Teaching (CTET)</option><option>Online degree</option><option>IIM / IIT executive program</option>
+          <optgroup label="Exam Pass: government exams"><option value="exam">SSC CGL / CHSL</option><option value="exam">UPSC</option><option value="exam">Banking (IBPS, SBI)</option><option value="exam">Railways (RRB)</option><option value="exam">State PSC</option><option value="exam">Defence (NDA, CDS)</option><option value="exam">Teaching (CTET)</option></optgroup><optgroup label="Degree Plan"><option value="degree">Online MBA</option><option value="degree">Online BBA / BCom</option><option value="degree">Online MCA</option></optgroup><optgroup label="Executive Plan"><option value="exec">IIM / IIT executive program</option></optgroup>
         </select>
       </label>
       <p class="err" id="er" role="alert"></p>
-      <button class="btn gold" type="submit">Get my free mock test</button>
+      <button class="btn gold" type="submit" id="sb">Get my free mock test</button>
       <p class="ok" id="ok" role="status"></p>
     </form>
+  </div>
+</section>
+
+<section class="band blogt" id="blog">
+  <div class="wrap">
+    <h2>From the TopperMinds blog</h2>
+    <p class="lede">Free guides on exam preparation, online degrees and careers, written by our mentors. New articles every week.</p>
+    <div class="bt"><a class="bp" href="blog/ssc-cgl-preparation-for-beginners/"><small>Government exams</small><h3>SSC CGL preparation for beginners: a 6-month plan</h3><p>What to study first, how to split your week, and when to start mock tests.</p><span>Read article</span></a><a class="bp" href="blog/iim-courses-without-cat/"><small>Executive education</small><h3>IIM courses without CAT: a 2027 guide for working professionals</h3><p>How IIM executive programs admit, who is eligible and how to choose one.</p><span>Read article</span></a><a class="bp" href="blog/how-to-check-ugc-approved-online-degree/"><small>Online degrees</small><h3>Is an online degree valid? How to check UGC approval</h3><p>The three checks to run on any university before you pay the fee.</p><span>Read article</span></a></div>
+    <p style="margin-top:22px"><a class="more" style="font-weight:600;color:var(--blue)" href="blog/">See all articles</a></p>
   </div>
 </section>
 
 <section class="band" id="faq">
   <div class="wrap">
     <h2>TopperMinds FAQs</h2>
-    <div class="faq" id="faqs"><details open=""><summary>What does one TopperMinds subscription include?</summary><p>Your pass gives unlimited access to eligible content in your track: live and recorded classes, notes, mock tests and previous year papers. The Topper Pass adds every exam track, monthly one-on-one doubt sessions and a personal mentor.</p></details><details><summary>Can I prepare for SSC CGL and bank exams together?</summary><p>Yes. Quant, reasoning and English overlap heavily across SSC, banking and railway exams, so the Topper Pass lets you prepare for several government exams with one study plan.</p></details><details><summary>Is TopperMinds good for affordable UPSC online coaching?</summary><p>The UPSC track covers Prelims, Mains and interview guidance at a fraction of typical classroom fees, with one-on-one doubt clearing for GS and optional subjects.</p></details><details><summary>Do you offer UGC-approved online degrees?</summary><p>Bachelor's and master's programs, including the online MBA, are delivered with UGC-approved partner universities. Our counsellors help you compare options before you apply.</p></details><details><summary>Can I take IIM courses without CAT?</summary><p>Yes. IIM executive programs and certificate courses for working professionals generally admit on work experience and academic background rather than a CAT score.</p></details><details><summary>How do one-on-one doubt sessions work?</summary><p>Book a slot in the app, share your question or a photo of it, and a subject expert explains it live. Notes and practice questions from the session are added to your plan.</p></details><details><summary>Is the mock test really free?</summary><p>Yes. Register with your name and mobile number to take a full-length free mock test and get your all-India rank. No payment details are needed.</p></details></div>
+    <div class="faq" id="faqs"><details open=""><summary>What does one TopperMinds subscription include?</summary><p>You get one TopperMinds account and choose a plan for your goal: the Exam Pass for government exams, the Degree Plan for UGC-recognised online degrees, or the Executive Plan for IIM and IIT programs. Everything inside a plan is unlimited, and you can add a second plan at 20% off.</p></details><details><summary>Can I prepare for SSC CGL and bank exams together?</summary><p>Yes. The Exam Pass covers every exam track, and quant, reasoning and English overlap heavily across SSC, banking and railway exams, so you can prepare for several government exams with one study plan.</p></details><details><summary>Is TopperMinds good for affordable UPSC online coaching?</summary><p>The UPSC track covers Prelims, Mains and interview guidance inside the ₹499 Exam Pass, a fraction of typical classroom fees, with one-on-one doubt clearing for GS and optional subjects.</p></details><details><summary>Where can I see the full course curriculum?</summary><p>Each plan has a curriculum page: government exams module by module, online degrees semester by semester, and executive programs month by month. Use the links in the Programs section or the top menu.</p></details><details><summary>Do you offer UGC-approved online degrees?</summary><p>Bachelor's and master's programs, including the online MBA, are delivered with UGC-entitled partner universities. You can verify any university on the UGC-DEB website before you apply.</p></details><details><summary>Can I take IIM courses without CAT?</summary><p>Yes. IIM executive programs and certificate courses for working professionals generally admit on work experience and academic background rather than a CAT score. Read our guide on the blog for details.</p></details><details><summary>How do one-on-one doubt sessions work?</summary><p>Book a slot in the app, share your question or a photo of it, and a subject expert explains it live. Notes and practice questions from the session are added to your plan.</p></details><details><summary>Is the mock test really free?</summary><p>Yes. Register with your name and mobile number to take a full-length free mock test and get your all-India rank. No payment details are needed.</p></details></div>
   </div>
 </section>
 
@@ -383,23 +410,25 @@ footer a{text-decoration:none}footer a:hover{text-decoration:underline}
       <a class="brand" href="#top" style="color:#fff"><img src="logo.png" alt="TopperMinds logo" width="44" height="44" loading="lazy">Topper<b>Minds</b></a>
       <p style="margin-top:12px;max-width:36ch">Accessible, affordable, high-quality education for academics, competitive exams and professional growth.</p>
     </div>
-    <div><h3>Learn</h3><ul><li><a href="#exams">Government exams</a></li><li><a href="#programs">Online degrees</a></li><li><a href="#programs">Executive education</a></li><li><a href="#doubts">Doubt clearing</a></li></ul></div>
-    <div><h3>Company</h3><ul><li><a href="#pricing">Pricing</a></li><li><a href="#why">Why TopperMinds</a></li><li><a href="#faq">FAQ</a></li><li><a href="#mock-test">Free mock test</a></li></ul></div>
-    <div><h3>Popular courses</h3><ul><li><a href="#ssc">SSC CGL online coaching</a></li><li><a href="#upsc">Affordable UPSC online coaching</a></li><li><a href="#banking">Bank exam online coaching</a></li><li><a href="#degrees">UGC-approved online degree</a></li><li><a href="#executive">IIM executive programs online</a></li></ul></div>
-    <div><h3>Follow us</h3><ul><li><a href="https://www.youtube.com/channel/UCmeOoXkxWMEIHDMv3fzqUsQ" target="_blank" rel="noopener">YouTube</a></li><li><a href="https://www.linkedin.com/in/topper-minds-045953446" target="_blank" rel="noopener">LinkedIn</a></li><li>Instagram (coming soon)</li><li>Telegram community (coming soon)</li></ul></div>
+    <div><h3>Courses</h3><ul><li><a href="courses/government-exams/">Government exams curriculum</a></li><li><a href="courses/online-degrees/">Online degree curriculum</a></li><li><a href="courses/executive-programs/">Executive program curriculum</a></li><li><a href="#doubts">Doubt clearing</a></li></ul></div>
+    <div><h3>Company</h3><ul><li><a href="#pricing">Pricing</a></li><li><a href="#why">Why TopperMinds</a></li><li><a href="#faq">FAQ</a></li><li><a href="blog/">Blog</a></li><li><a href="#mock-test">Free mock test</a></li></ul></div>
+    <div><h3>Popular courses</h3><ul><li><a href="courses/government-exams/#ssc">SSC CGL online coaching</a></li><li><a href="courses/government-exams/#upsc">Affordable UPSC online coaching</a></li><li><a href="courses/government-exams/#banking">Bank exam online coaching</a></li><li><a href="courses/online-degrees/">UGC-approved online degree</a></li><li><a href="courses/executive-programs/">IIM executive programs online</a></li></ul></div>
+    <div><h3>Follow us</h3><div class="soc" aria-label="TopperMinds on social media"><a href="https://www.youtube.com/channel/UCmeOoXkxWMEIHDMv3fzqUsQ" target="_blank" rel="noopener" aria-label="TopperMinds on YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9l6 3-6 3z" fill="var(--sbg)"/></svg></a><a href="https://www.linkedin.com/company/toppermindsedu" target="_blank" rel="noopener" aria-label="TopperMinds on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="4" fill="currentColor"/><circle cx="7.2" cy="7.4" r="1.6" fill="var(--sbg)"/><rect x="5.8" y="10" width="2.8" height="8" fill="var(--sbg)"/><path d="M11 10h2.7v1.3c.5-.9 1.6-1.5 2.9-1.5 2.4 0 3.4 1.5 3.4 4V18h-2.8v-3.7c0-1.2-.4-2-1.5-2s-1.9.8-1.9 2V18H11z" fill="var(--sbg)"/></svg></a><span class="soon" role="img" aria-label="Instagram: coming soon" title="Instagram: coming soon"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg></span><span class="soon" role="img" aria-label="Facebook: coming soon" title="Facebook: coming soon"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M13.4 21.9v-7.3h2.4l.4-2.9h-2.8V9.9c0-.8.3-1.4 1.4-1.4h1.5V5.9c-.3 0-1.1-.1-2.2-.1-2.2 0-3.6 1.3-3.6 3.7v2.2H8.1v2.9h2.4v7.3z" fill="var(--sbg)"/></svg></span></div></div>
   </div>
   <div class="wrap legal">© 2026 TopperMinds. Concept website created for an IIM Visakhapatnam capstone project. Programs, partners and prices shown are illustrative.</div>
 </footer>
 
 <script>
 {
-const f=document.getElementById('lf'),er=document.getElementById('er'),ok=document.getElementById('ok');
+const f=document.getElementById('lf'),er=document.getElementById('er'),ok=document.getElementById('ok'),gl=document.getElementById('gl'),sb=document.getElementById('sb');
+const cta={exam:['Get my free mock test','mock test link'],degree:['Book free counselling call','counselling call details'],exec:['Talk to a program advisor','program advisor call details']};
+const sync=()=>{sb.textContent=cta[gl.value][0]};gl.addEventListener('change',sync);sync();
 f.addEventListener('submit',ev=>{ev.preventDefault();
- const n=document.getElementById('nm').value.trim(),p=document.getElementById('ph').value.replace(/\D/g,''),g=document.getElementById('gl').value;
+ const n=document.getElementById('nm').value.trim(),p=document.getElementById('ph').value.replace(/\D/g,''),g=gl.options[gl.selectedIndex].text,k=gl.value;
  if(!n){er.textContent='Please enter your name.';return}
  if(!/^[6-9]\d{9}$/.test(p)){er.textContent='Please enter a valid 10-digit Indian mobile number.';return}
  er.textContent='';ok.textContent='';
- ok.append('Thanks, '+n+'. This is a demo site, so nothing was sent, but on the live site your '+g+' mock test link would arrive on WhatsApp.');
+ ok.append('Thanks, '+n+'. This is a demo site, so nothing was sent, but on the live site your '+g+' '+cta[k][1]+' would arrive on WhatsApp.');
  ok.classList.add('on');
 });
 }
